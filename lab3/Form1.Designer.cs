@@ -20,20 +20,40 @@
 			base.Dispose(disposing);
 		}
 
-		#region Windows Form Designer generated code
+        #region Windows Form Designer generated code
 
-		/// <summary>
-		///  Required method for Designer support - do not modify
-		///  the contents of this method with the code editor.
-		/// </summary>
-		private void InitializeComponent()
-		{
-			this.components = new System.ComponentModel.Container();
-			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(800, 450);
-			this.Text = "Form1";
-		}
+        /// <summary>
+        ///  Required method for Designer support - do not modify
+        ///  the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            buttonShow = new Button();
+            SuspendLayout();
+            // 
+            // buttonShow
+            // 
+            buttonShow.Location = new Point(150, 82);
+            buttonShow.Name = "buttonShow";
+            buttonShow.Size = new Size(75, 23);
+            buttonShow.TabIndex = 0;
+            buttonShow.Text = "Show";
+            buttonShow.UseVisualStyleBackColor = true;
+            buttonShow.Click += buttonShow_Click;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(356, 202);
+            Controls.Add(buttonShow);
+            Name = "Form1";
+            Text = "Form1";
+            ResumeLayout(false);
+        }
 
-		#endregion
-	}
+        #endregion
+
+        private Button buttonShow;
+    }
 }
