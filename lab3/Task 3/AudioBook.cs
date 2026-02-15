@@ -43,25 +43,7 @@ namespace lab3
 
             public override string GetInfo()
             {
-                return $"{Title} by {Author} ({FileSize}MB), {Format}";
-            }
-        }
-        public class Textbook : Book 
-        {
-            private string subject;
-            public string Subject
-            {
-                 get { return subject; }
-                set 
-                {
-                    if (string.IsNullOrWhiteSpace(value))
-                        throw new ArgumentException("Subject cannot be empty.");
-                    subject = value;
-                }
-            }
-            public override string GetInfo()
-            {
-                return $"{Title} by {Author} - Subject: {Subject}";
+                return $"{Title} by {Author} - {FileSize}MB ({Format})";
             }
         }
 
