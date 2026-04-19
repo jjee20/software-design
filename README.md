@@ -6,22 +6,6 @@
 
 ---
 
-##  Objectives
-* Understand recursion and implement it in C#.
-* Implement recursive functions for tasks such as factorial and Fibonacci sequences.
-* Visualize recursive operations in WinForms.
-* Use Git Flow to manage your project.
-
-##  Materials
-* Laboratory manual
-* 1 Computer Set
-* Visual Studio IDE
-
-##  Introduction
-This week focuses on two fundamental concepts in programming: data structures and recursion. Recursion is a programming technique where a function calls itself to solve smaller instances of a problem, while data structures help organize and store data efficiently. By combining both concepts, we can tackle complex problems such as calculating the factorial of a number, finding the Fibonacci sequence, or recursively summing elements of an array. In this sprint, you will implement recursive algorithms using C#, visualize the results using a WinForms GUI, and manage your project code using Git Flow.
-
----
-
 ##  Task Summaries
 
 ### Task 1. Recursive Factorial Implementation
